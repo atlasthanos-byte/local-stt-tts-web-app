@@ -1,0 +1,36 @@
+# CPU-only requirements for TTS-STT Sentence-Level Editor
+# Install with: pip install -r requirements-cpu.txt
+
+# Core web framework
+Flask==3.1.3
+flask-cors==6.0.2
+
+# AI/ML - CPU versions
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.10.0+cpu
+torchaudio==2.10.0+cpu
+
+# Audio processing
+soundfile==0.13.1
+openai-whisper
+
+# TTS/STT
+transformers==5.2.0
+kokoro==0.9.4
+misaki==0.9.4
+espeakng-loader==0.2.4
+
+# YouTube downloading
+yt-dlp==2026.2.21
+
+# HTTP requests
+requests==2.32.3
+httpx==0.28.1
+huggingface_hub==1.5.0
+
+# NumPy 1.x for compatibility with thinc/spacy
+numpy<2.0.0
+
+# Utilities
+uuid
+python-magic
